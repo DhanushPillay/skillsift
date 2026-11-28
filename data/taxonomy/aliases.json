@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "description": "Controlled mapping from non-canonical surface aliases observed in model outputs to canonical taxonomy skills in skill-list.csv.",
+  "aliases": {
+    "API": "REST APIs",
+    "Excel": "Microsoft Excel",
+    "Financial Modeling": "Financial Modelling",
+    "JS": "JavaScript",
+    "ML": "Machine Learning",
+    "Node": "Node.js",
+    "Postgres": "PostgreSQL",
+    "Social Media": "Social Media Marketing"
+  }
+}
