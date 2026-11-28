@@ -1,0 +1,3786 @@
+{
+  "taxonomy_size": 54,
+  "total_jds": 50,
+  "primary_metrics": {
+    "mode": "required_strict",
+    "total_jds": 50,
+    "total_predicted": 200,
+    "total_expected_for_recall": 177,
+    "right_count": 134,
+    "wrong_count": 66,
+    "missing_count": 43,
+    "precision": 0.67,
+    "recall": 0.757062,
+    "miss_rate": 0.242938,
+    "f1": 0.710875,
+    "perfect_jd_count": 7
+  },
+  "sensitivity_metrics": [
+    {
+      "mode": "required_normalized",
+      "total_jds": 50,
+      "total_predicted": 200,
+      "total_expected_for_recall": 177,
+      "right_count": 152,
+      "wrong_count": 48,
+      "missing_count": 25,
+      "precision": 0.76,
+      "recall": 0.858757,
+      "miss_rate": 0.141243,
+      "f1": 0.806366,
+      "perfect_jd_count": 10
+    },
+    {
+      "mode": "optional_tolerant_strict",
+      "total_jds": 50,
+      "total_predicted": 200,
+      "total_expected_for_recall": 177,
+      "right_count": 154,
+      "wrong_count": 46,
+      "missing_count": 43,
+      "precision": 0.77,
+      "recall": 0.757062,
+      "miss_rate": 0.242938,
+      "f1": 0.763476,
+      "perfect_jd_count": 9
+    },
+    {
+      "mode": "optional_tolerant_normalized",
+      "total_jds": 50,
+      "total_predicted": 200,
+      "total_expected_for_recall": 177,
+      "right_count": 172,
+      "wrong_count": 28,
+      "missing_count": 25,
+      "precision": 0.86,
+      "recall": 0.858757,
+      "miss_rate": 0.141243,
+      "f1": 0.859378,
+      "perfect_jd_count": 14
+    },
+    {
+      "mode": "all_stated_strict",
+      "total_jds": 50,
+      "total_predicted": 200,
+      "total_expected_for_recall": 227,
+      "right_count": 154,
+      "wrong_count": 46,
+      "missing_count": 73,
+      "precision": 0.77,
+      "recall": 0.678414,
+      "miss_rate": 0.321586,
+      "f1": 0.721311,
+      "perfect_jd_count": 2
+    },
+    {
+      "mode": "all_stated_normalized",
+      "total_jds": 50,
+      "total_predicted": 200,
+      "total_expected_for_recall": 227,
+      "right_count": 172,
+      "wrong_count": 28,
+      "missing_count": 55,
+      "precision": 0.86,
+      "recall": 0.757709,
+      "miss_rate": 0.242291,
+      "f1": 0.805621,
+      "perfect_jd_count": 4
+    }
+  ],
+  "wrong_breakdown": {
+    "optional_as_flat_tag": 20,
+    "non_canonical_alias": 18,
+    "oov_soft_skill": 16,
+    "company_prior_hallucination": 12
+  },
+  "rows": [
+    {
+      "jd_id": "JD001",
+      "title": "Data Analyst Intern",
+      "company": "Kite Learning",
+      "required_skills": [
+        "Python",
+        "Statistics",
+        "Microsoft Excel"
+      ],
+      "nice_to_have_skills": [
+        "Data Cleaning"
+      ],
+      "model_tags": [
+        "Statistics",
+        "Microsoft Excel",
+        "Teamwork",
+        "Python"
+      ],
+      "right_tags": [
+        "Statistics",
+        "Microsoft Excel",
+        "Python"
+      ],
+      "wrong_tags": [
+        "Teamwork"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Teamwork",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Data Cleaning"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD002",
+      "title": "Frontend Developer Intern",
+      "company": "Orbit Logistics",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "JavaScript"
+      ],
+      "nice_to_have_skills": [
+        "HTML"
+      ],
+      "model_tags": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "right_tags": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [
+        "React"
+      ],
+      "missing_optional": [
+        "HTML"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD003",
+      "title": "Backend Developer Intern",
+      "company": "Vayu Mobility",
+      "required_skills": [
+        "Docker",
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js",
+        "Git"
+      ],
+      "nice_to_have_skills": [
+        "Python"
+      ],
+      "model_tags": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node",
+        "Leadership",
+        "Docker"
+      ],
+      "right_tags": [
+        "REST APIs",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "wrong_tags": [
+        "Node",
+        "Leadership"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Node",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Node.js"
+        },
+        {
+          "tag": "Leadership",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Node.js",
+        "Git"
+      ],
+      "missing_optional": [
+        "Python"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD004",
+      "title": "Content Writer Intern",
+      "company": "Orbit Logistics",
+      "required_skills": [
+        "Content Writing",
+        "Research",
+        "WordPress"
+      ],
+      "nice_to_have_skills": [
+        "SEO"
+      ],
+      "model_tags": [
+        "SEO",
+        "WordPress",
+        "Research",
+        "Content Writing",
+        "SAP"
+      ],
+      "right_tags": [
+        "WordPress",
+        "Research",
+        "Content Writing"
+      ],
+      "wrong_tags": [
+        "SEO",
+        "SAP"
+      ],
+      "wrong_details": [
+        {
+          "tag": "SEO",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "SAP",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "SEO"
+      ],
+      "tagged_optional": [
+        "SEO"
+      ]
+    },
+    {
+      "jd_id": "JD005",
+      "title": "Marketing Intern",
+      "company": "Nimbus AI Labs",
+      "required_skills": [
+        "Canva",
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics"
+      ],
+      "nice_to_have_skills": [
+        "Social Media Marketing"
+      ],
+      "model_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva",
+        "Copywriting",
+        "Machine Learning",
+        "Social Media Marketing"
+      ],
+      "right_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva",
+        "Copywriting"
+      ],
+      "wrong_tags": [
+        "Machine Learning",
+        "Social Media Marketing"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Machine Learning",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        },
+        {
+          "tag": "Social Media Marketing",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Social Media Marketing"
+      ],
+      "tagged_optional": [
+        "Social Media Marketing"
+      ]
+    },
+    {
+      "jd_id": "JD006",
+      "title": "UI/UX Design Intern",
+      "company": "Kite Learning",
+      "required_skills": [
+        "Wireframing",
+        "User Research",
+        "Figma",
+        "Design Systems"
+      ],
+      "nice_to_have_skills": [
+        "Prototyping"
+      ],
+      "model_tags": [
+        "Design Systems",
+        "User Research",
+        "Wireframing",
+        "Figma"
+      ],
+      "right_tags": [
+        "Design Systems",
+        "User Research",
+        "Wireframing",
+        "Figma"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [],
+      "missing_optional": [
+        "Prototyping"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD007",
+      "title": "Finance Intern",
+      "company": "Lumen Cloud Systems",
+      "required_skills": [
+        "Financial Modelling",
+        "Microsoft Excel",
+        "Accounting",
+        "GST"
+      ],
+      "nice_to_have_skills": [
+        "Tally"
+      ],
+      "model_tags": [
+        "Financial Modeling",
+        "Accounting",
+        "Microsoft Excel",
+        "GST",
+        "Kubernetes"
+      ],
+      "right_tags": [
+        "Accounting",
+        "Microsoft Excel",
+        "GST"
+      ],
+      "wrong_tags": [
+        "Financial Modeling",
+        "Kubernetes"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Financial Modeling",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Financial Modelling"
+        },
+        {
+          "tag": "Kubernetes",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Financial Modelling"
+      ],
+      "missing_optional": [
+        "Tally"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD008",
+      "title": "Machine Learning Intern",
+      "company": "Tarang Media",
+      "required_skills": [
+        "PyTorch",
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Statistics"
+      ],
+      "nice_to_have_skills": [
+        "Pandas"
+      ],
+      "model_tags": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "Time Management",
+        "PyTorch"
+      ],
+      "right_tags": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "PyTorch"
+      ],
+      "wrong_tags": [
+        "Time Management"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Time Management",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Machine Learning"
+      ],
+      "missing_optional": [
+        "Pandas"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD009",
+      "title": "Customer Support Intern",
+      "company": "Saffron Foods",
+      "required_skills": [
+        "Customer Support",
+        "Microsoft Excel",
+        "Written English"
+      ],
+      "nice_to_have_skills": [
+        "Zendesk"
+      ],
+      "model_tags": [
+        "Zendesk",
+        "Customer Support",
+        "Written English"
+      ],
+      "right_tags": [
+        "Customer Support",
+        "Written English"
+      ],
+      "wrong_tags": [
+        "Zendesk"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Zendesk",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Microsoft Excel"
+      ],
+      "missing_optional": [
+        "Zendesk"
+      ],
+      "tagged_optional": [
+        "Zendesk"
+      ]
+    },
+    {
+      "jd_id": "JD010",
+      "title": "HR Intern",
+      "company": "Tarang Media",
+      "required_skills": [
+        "Recruiting",
+        "Interviewing",
+        "HR Operations"
+      ],
+      "nice_to_have_skills": [
+        "Microsoft Excel"
+      ],
+      "model_tags": [
+        "Recruiting"
+      ],
+      "right_tags": [
+        "Recruiting"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [
+        "Interviewing",
+        "HR Operations"
+      ],
+      "missing_optional": [
+        "Microsoft Excel"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD011",
+      "title": "Data Analyst Intern",
+      "company": "Vayu Mobility",
+      "required_skills": [
+        "Data Cleaning",
+        "SQL",
+        "Tableau",
+        "Microsoft Excel",
+        "Power BI"
+      ],
+      "nice_to_have_skills": [
+        "Python"
+      ],
+      "model_tags": [
+        "SQL",
+        "Power BI",
+        "Data Cleaning",
+        "Leadership",
+        "Python",
+        "Tableau",
+        "Microsoft Excel"
+      ],
+      "right_tags": [
+        "SQL",
+        "Power BI",
+        "Data Cleaning",
+        "Tableau",
+        "Microsoft Excel"
+      ],
+      "wrong_tags": [
+        "Leadership",
+        "Python"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Leadership",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        },
+        {
+          "tag": "Python",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Python"
+      ],
+      "tagged_optional": [
+        "Python"
+      ]
+    },
+    {
+      "jd_id": "JD012",
+      "title": "Frontend Developer Intern",
+      "company": "Lumen Cloud Systems",
+      "required_skills": [
+        "CSS",
+        "TypeScript",
+        "Git"
+      ],
+      "nice_to_have_skills": [
+        "HTML"
+      ],
+      "model_tags": [
+        "TypeScript",
+        "Kubernetes",
+        "CSS",
+        "Git"
+      ],
+      "right_tags": [
+        "TypeScript",
+        "CSS",
+        "Git"
+      ],
+      "wrong_tags": [
+        "Kubernetes"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Kubernetes",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "HTML"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD013",
+      "title": "Backend Developer Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "Node.js",
+        "PostgreSQL",
+        "Python"
+      ],
+      "nice_to_have_skills": [
+        "Docker"
+      ],
+      "model_tags": [
+        "Problem Solving",
+        "Python",
+        "Node"
+      ],
+      "right_tags": [
+        "Python"
+      ],
+      "wrong_tags": [
+        "Problem Solving",
+        "Node"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Problem Solving",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        },
+        {
+          "tag": "Node",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Node.js"
+        }
+      ],
+      "missing_required": [
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "missing_optional": [
+        "Docker"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD014",
+      "title": "Content Writer Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "Research",
+        "SEO",
+        "Content Writing"
+      ],
+      "nice_to_have_skills": [
+        "WordPress"
+      ],
+      "model_tags": [
+        "Research",
+        "SEO"
+      ],
+      "right_tags": [
+        "Research",
+        "SEO"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [
+        "Content Writing"
+      ],
+      "missing_optional": [
+        "WordPress"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD015",
+      "title": "Marketing Intern",
+      "company": "Saffron Foods",
+      "required_skills": [
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics",
+        "Canva"
+      ],
+      "nice_to_have_skills": [
+        "Social Media Marketing"
+      ],
+      "model_tags": [
+        "Email Marketing",
+        "Copywriting",
+        "Leadership",
+        "Google Analytics"
+      ],
+      "right_tags": [
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics"
+      ],
+      "wrong_tags": [
+        "Leadership"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Leadership",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Canva"
+      ],
+      "missing_optional": [
+        "Social Media Marketing"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD016",
+      "title": "UI/UX Design Intern",
+      "company": "Saffron Foods",
+      "required_skills": [
+        "Prototyping",
+        "Figma",
+        "Design Systems"
+      ],
+      "nice_to_have_skills": [
+        "Wireframing"
+      ],
+      "model_tags": [
+        "Prototyping",
+        "Design Systems"
+      ],
+      "right_tags": [
+        "Prototyping",
+        "Design Systems"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [
+        "Figma"
+      ],
+      "missing_optional": [
+        "Wireframing"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD017",
+      "title": "Finance Intern",
+      "company": "Kosha Fintech",
+      "required_skills": [
+        "Tally",
+        "Accounting",
+        "Financial Modelling"
+      ],
+      "nice_to_have_skills": [
+        "GST"
+      ],
+      "model_tags": [
+        "Tally",
+        "Accounting",
+        "Financial Modeling"
+      ],
+      "right_tags": [
+        "Tally",
+        "Accounting"
+      ],
+      "wrong_tags": [
+        "Financial Modeling"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Financial Modeling",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Financial Modelling"
+        }
+      ],
+      "missing_required": [
+        "Financial Modelling"
+      ],
+      "missing_optional": [
+        "GST"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD018",
+      "title": "Machine Learning Intern",
+      "company": "Kosha Fintech",
+      "required_skills": [
+        "Machine Learning",
+        "Pandas",
+        "SQL",
+        "PyTorch"
+      ],
+      "nice_to_have_skills": [
+        "Statistics"
+      ],
+      "model_tags": [
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "Blockchain"
+      ],
+      "right_tags": [
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "PyTorch"
+      ],
+      "wrong_tags": [
+        "Blockchain"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Blockchain",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Statistics"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD019",
+      "title": "Customer Support Intern",
+      "company": "Tarang Media",
+      "required_skills": [
+        "Microsoft Excel",
+        "Customer Support",
+        "Written English"
+      ],
+      "nice_to_have_skills": [
+        "Zendesk"
+      ],
+      "model_tags": [
+        "Microsoft Excel",
+        "Teamwork",
+        "Customer Support"
+      ],
+      "right_tags": [
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "wrong_tags": [
+        "Teamwork"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Teamwork",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Written English"
+      ],
+      "missing_optional": [
+        "Zendesk"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD020",
+      "title": "HR Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing"
+      ],
+      "nice_to_have_skills": [
+        "HR Operations"
+      ],
+      "model_tags": [
+        "Recruiting",
+        "Interviewing",
+        "Excel"
+      ],
+      "right_tags": [
+        "Recruiting",
+        "Interviewing"
+      ],
+      "wrong_tags": [
+        "Excel"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Excel",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Microsoft Excel"
+        }
+      ],
+      "missing_required": [
+        "Microsoft Excel"
+      ],
+      "missing_optional": [
+        "HR Operations"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD021",
+      "title": "Data Analyst Intern",
+      "company": "Brightlane Retail",
+      "required_skills": [
+        "SQL",
+        "Tableau",
+        "Data Cleaning",
+        "Statistics"
+      ],
+      "nice_to_have_skills": [
+        "Python"
+      ],
+      "model_tags": [
+        "Tableau",
+        "Data Cleaning",
+        "SQL",
+        "Statistics"
+      ],
+      "right_tags": [
+        "Tableau",
+        "Data Cleaning",
+        "SQL",
+        "Statistics"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [],
+      "missing_optional": [
+        "Python"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD022",
+      "title": "Frontend Developer Intern",
+      "company": "Kite Learning",
+      "required_skills": [
+        "TypeScript",
+        "CSS",
+        "React",
+        "HTML",
+        "JavaScript"
+      ],
+      "nice_to_have_skills": [
+        "Git"
+      ],
+      "model_tags": [
+        "Git",
+        "React",
+        "CSS",
+        "TypeScript",
+        "JS"
+      ],
+      "right_tags": [
+        "React",
+        "CSS",
+        "TypeScript"
+      ],
+      "wrong_tags": [
+        "Git",
+        "JS"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Git",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "JS",
+          "reason": "non_canonical_alias",
+          "canonical_target": "JavaScript"
+        }
+      ],
+      "missing_required": [
+        "HTML",
+        "JavaScript"
+      ],
+      "missing_optional": [
+        "Git"
+      ],
+      "tagged_optional": [
+        "Git"
+      ]
+    },
+    {
+      "jd_id": "JD023",
+      "title": "Backend Developer Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "Python",
+        "Docker",
+        "Node.js",
+        "REST APIs"
+      ],
+      "nice_to_have_skills": [
+        "PostgreSQL"
+      ],
+      "model_tags": [
+        "Node",
+        "Docker",
+        "API",
+        "Python",
+        "PostgreSQL",
+        "Communication"
+      ],
+      "right_tags": [
+        "Docker",
+        "Python"
+      ],
+      "wrong_tags": [
+        "Node",
+        "API",
+        "PostgreSQL",
+        "Communication"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Node",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Node.js"
+        },
+        {
+          "tag": "API",
+          "reason": "non_canonical_alias",
+          "canonical_target": "REST APIs"
+        },
+        {
+          "tag": "PostgreSQL",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "Communication",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Node.js",
+        "REST APIs"
+      ],
+      "missing_optional": [
+        "PostgreSQL"
+      ],
+      "tagged_optional": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "jd_id": "JD024",
+      "title": "Content Writer Intern",
+      "company": "Kosha Fintech",
+      "required_skills": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "nice_to_have_skills": [
+        "Research"
+      ],
+      "model_tags": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "right_tags": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [],
+      "missing_optional": [
+        "Research"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD025",
+      "title": "Marketing Intern",
+      "company": "Lumen Cloud Systems",
+      "required_skills": [
+        "Canva",
+        "Google Analytics",
+        "Email Marketing"
+      ],
+      "nice_to_have_skills": [
+        "Social Media Marketing"
+      ],
+      "model_tags": [
+        "Email Marketing",
+        "Leadership",
+        "Google Analytics",
+        "Kubernetes",
+        "Canva"
+      ],
+      "right_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva"
+      ],
+      "wrong_tags": [
+        "Leadership",
+        "Kubernetes"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Leadership",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        },
+        {
+          "tag": "Kubernetes",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Social Media Marketing"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD026",
+      "title": "UI/UX Design Intern",
+      "company": "Brightlane Retail",
+      "required_skills": [
+        "Wireframing",
+        "Design Systems",
+        "Figma"
+      ],
+      "nice_to_have_skills": [
+        "Prototyping"
+      ],
+      "model_tags": [
+        "Leadership",
+        "Design Systems",
+        "Wireframing",
+        "Figma"
+      ],
+      "right_tags": [
+        "Design Systems",
+        "Wireframing",
+        "Figma"
+      ],
+      "wrong_tags": [
+        "Leadership"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Leadership",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Prototyping"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD027",
+      "title": "Finance Intern",
+      "company": "Tarang Media",
+      "required_skills": [
+        "GST",
+        "Accounting",
+        "Tally",
+        "Financial Modelling"
+      ],
+      "nice_to_have_skills": [
+        "Microsoft Excel"
+      ],
+      "model_tags": [
+        "Problem Solving",
+        "Tally",
+        "Financial Modeling"
+      ],
+      "right_tags": [
+        "Tally"
+      ],
+      "wrong_tags": [
+        "Problem Solving",
+        "Financial Modeling"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Problem Solving",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        },
+        {
+          "tag": "Financial Modeling",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Financial Modelling"
+        }
+      ],
+      "missing_required": [
+        "GST",
+        "Accounting",
+        "Financial Modelling"
+      ],
+      "missing_optional": [
+        "Microsoft Excel"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD028",
+      "title": "Machine Learning Intern",
+      "company": "Lumen Cloud Systems",
+      "required_skills": [
+        "Machine Learning",
+        "Pandas",
+        "PyTorch"
+      ],
+      "nice_to_have_skills": [
+        "Python"
+      ],
+      "model_tags": [
+        "Pandas",
+        "Python",
+        "PyTorch"
+      ],
+      "right_tags": [
+        "Pandas",
+        "PyTorch"
+      ],
+      "wrong_tags": [
+        "Python"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Python",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Machine Learning"
+      ],
+      "missing_optional": [
+        "Python"
+      ],
+      "tagged_optional": [
+        "Python"
+      ]
+    },
+    {
+      "jd_id": "JD029",
+      "title": "Customer Support Intern",
+      "company": "Kite Learning",
+      "required_skills": [
+        "Microsoft Excel",
+        "Written English",
+        "Zendesk"
+      ],
+      "nice_to_have_skills": [
+        "Customer Support"
+      ],
+      "model_tags": [
+        "Microsoft Excel",
+        "Written English",
+        "Customer Support"
+      ],
+      "right_tags": [
+        "Microsoft Excel",
+        "Written English"
+      ],
+      "wrong_tags": [
+        "Customer Support"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Customer Support",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Zendesk"
+      ],
+      "missing_optional": [
+        "Customer Support"
+      ],
+      "tagged_optional": [
+        "Customer Support"
+      ]
+    },
+    {
+      "jd_id": "JD030",
+      "title": "HR Intern",
+      "company": "Kosha Fintech",
+      "required_skills": [
+        "Microsoft Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "nice_to_have_skills": [
+        "Interviewing"
+      ],
+      "model_tags": [
+        "Excel",
+        "Recruiting",
+        "HR Operations",
+        "Blockchain",
+        "Leadership"
+      ],
+      "right_tags": [
+        "Recruiting",
+        "HR Operations"
+      ],
+      "wrong_tags": [
+        "Excel",
+        "Blockchain",
+        "Leadership"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Excel",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Microsoft Excel"
+        },
+        {
+          "tag": "Blockchain",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        },
+        {
+          "tag": "Leadership",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Microsoft Excel"
+      ],
+      "missing_optional": [
+        "Interviewing"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD031",
+      "title": "Data Analyst Intern",
+      "company": "Tarang Media",
+      "required_skills": [
+        "Data Cleaning",
+        "Microsoft Excel",
+        "Python",
+        "Statistics"
+      ],
+      "nice_to_have_skills": [
+        "SQL"
+      ],
+      "model_tags": [
+        "Data Cleaning",
+        "Python",
+        "Communication",
+        "Excel",
+        "Statistics"
+      ],
+      "right_tags": [
+        "Data Cleaning",
+        "Python",
+        "Statistics"
+      ],
+      "wrong_tags": [
+        "Communication",
+        "Excel"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Communication",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        },
+        {
+          "tag": "Excel",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Microsoft Excel"
+        }
+      ],
+      "missing_required": [
+        "Microsoft Excel"
+      ],
+      "missing_optional": [
+        "SQL"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD032",
+      "title": "Frontend Developer Intern",
+      "company": "Vayu Mobility",
+      "required_skills": [
+        "React",
+        "HTML",
+        "JavaScript",
+        "Git"
+      ],
+      "nice_to_have_skills": [
+        "CSS"
+      ],
+      "model_tags": [
+        "HTML",
+        "Git",
+        "React",
+        "JavaScript"
+      ],
+      "right_tags": [
+        "HTML",
+        "Git",
+        "React",
+        "JavaScript"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [],
+      "missing_optional": [
+        "CSS"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD033",
+      "title": "Backend Developer Intern",
+      "company": "Saffron Foods",
+      "required_skills": [
+        "Python",
+        "Node.js",
+        "PostgreSQL",
+        "Git"
+      ],
+      "nice_to_have_skills": [
+        "REST APIs"
+      ],
+      "model_tags": [
+        "Node.js",
+        "Postgres",
+        "Python",
+        "Git"
+      ],
+      "right_tags": [
+        "Node.js",
+        "Python",
+        "Git"
+      ],
+      "wrong_tags": [
+        "Postgres"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Postgres",
+          "reason": "non_canonical_alias",
+          "canonical_target": "PostgreSQL"
+        }
+      ],
+      "missing_required": [
+        "PostgreSQL"
+      ],
+      "missing_optional": [
+        "REST APIs"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD034",
+      "title": "Content Writer Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "WordPress",
+        "Research",
+        "Content Writing"
+      ],
+      "nice_to_have_skills": [
+        "SEO"
+      ],
+      "model_tags": [
+        "WordPress",
+        "Content Writing",
+        "Research",
+        "SEO"
+      ],
+      "right_tags": [
+        "WordPress",
+        "Content Writing",
+        "Research"
+      ],
+      "wrong_tags": [
+        "SEO"
+      ],
+      "wrong_details": [
+        {
+          "tag": "SEO",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "SEO"
+      ],
+      "tagged_optional": [
+        "SEO"
+      ]
+    },
+    {
+      "jd_id": "JD035",
+      "title": "Marketing Intern",
+      "company": "Kosha Fintech",
+      "required_skills": [
+        "Email Marketing",
+        "Google Analytics",
+        "Copywriting",
+        "Canva"
+      ],
+      "nice_to_have_skills": [
+        "Social Media Marketing"
+      ],
+      "model_tags": [
+        "Google Analytics",
+        "Canva",
+        "Blockchain",
+        "Email Marketing",
+        "Social Media Marketing",
+        "Copywriting"
+      ],
+      "right_tags": [
+        "Google Analytics",
+        "Canva",
+        "Email Marketing",
+        "Copywriting"
+      ],
+      "wrong_tags": [
+        "Blockchain",
+        "Social Media Marketing"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Blockchain",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        },
+        {
+          "tag": "Social Media Marketing",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Social Media Marketing"
+      ],
+      "tagged_optional": [
+        "Social Media Marketing"
+      ]
+    },
+    {
+      "jd_id": "JD036",
+      "title": "UI/UX Design Intern",
+      "company": "Tarang Media",
+      "required_skills": [
+        "User Research",
+        "Figma",
+        "Wireframing"
+      ],
+      "nice_to_have_skills": [
+        "Design Systems"
+      ],
+      "model_tags": [
+        "Wireframing",
+        "Figma",
+        "User Research"
+      ],
+      "right_tags": [
+        "Wireframing",
+        "Figma",
+        "User Research"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [],
+      "missing_optional": [
+        "Design Systems"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD037",
+      "title": "Finance Intern",
+      "company": "Kite Learning",
+      "required_skills": [
+        "Financial Modelling",
+        "Tally",
+        "Accounting"
+      ],
+      "nice_to_have_skills": [
+        "GST"
+      ],
+      "model_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Tally"
+      ],
+      "right_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Tally"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [],
+      "missing_optional": [
+        "GST"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD038",
+      "title": "Machine Learning Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "Pandas",
+        "SQL",
+        "Python",
+        "PyTorch",
+        "Statistics"
+      ],
+      "nice_to_have_skills": [
+        "Machine Learning"
+      ],
+      "model_tags": [
+        "SQL",
+        "Python",
+        "Machine Learning",
+        "Pandas",
+        "PyTorch",
+        "Statistics"
+      ],
+      "right_tags": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "PyTorch",
+        "Statistics"
+      ],
+      "wrong_tags": [
+        "Machine Learning"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Machine Learning",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Machine Learning"
+      ],
+      "tagged_optional": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "jd_id": "JD039",
+      "title": "Customer Support Intern",
+      "company": "Brightlane Retail",
+      "required_skills": [
+        "Microsoft Excel",
+        "Customer Support",
+        "Written English"
+      ],
+      "nice_to_have_skills": [
+        "Zendesk"
+      ],
+      "model_tags": [
+        "Zendesk",
+        "Written English",
+        "Microsoft Excel",
+        "Teamwork",
+        "Customer Support"
+      ],
+      "right_tags": [
+        "Written English",
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "wrong_tags": [
+        "Zendesk",
+        "Teamwork"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Zendesk",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "Teamwork",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "Zendesk"
+      ],
+      "tagged_optional": [
+        "Zendesk"
+      ]
+    },
+    {
+      "jd_id": "JD040",
+      "title": "HR Intern",
+      "company": "Orbit Logistics",
+      "required_skills": [
+        "Recruiting",
+        "Interviewing",
+        "Microsoft Excel"
+      ],
+      "nice_to_have_skills": [
+        "HR Operations"
+      ],
+      "model_tags": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing",
+        "Leadership",
+        "SAP",
+        "HR Operations"
+      ],
+      "right_tags": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing"
+      ],
+      "wrong_tags": [
+        "Leadership",
+        "SAP",
+        "HR Operations"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Leadership",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        },
+        {
+          "tag": "SAP",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        },
+        {
+          "tag": "HR Operations",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [],
+      "missing_optional": [
+        "HR Operations"
+      ],
+      "tagged_optional": [
+        "HR Operations"
+      ]
+    },
+    {
+      "jd_id": "JD041",
+      "title": "Data Analyst Intern",
+      "company": "Nimbus AI Labs",
+      "required_skills": [
+        "Power BI",
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "nice_to_have_skills": [
+        "SQL"
+      ],
+      "model_tags": [
+        "Machine Learning",
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "right_tags": [
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "wrong_tags": [
+        "Machine Learning"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Machine Learning",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Power BI"
+      ],
+      "missing_optional": [
+        "SQL"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD042",
+      "title": "Frontend Developer Intern",
+      "company": "Vayu Mobility",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "Git"
+      ],
+      "nice_to_have_skills": [
+        "CSS"
+      ],
+      "model_tags": [
+        "JavaScript",
+        "Git",
+        "React"
+      ],
+      "right_tags": [
+        "JavaScript",
+        "Git",
+        "React"
+      ],
+      "wrong_tags": [],
+      "wrong_details": [],
+      "missing_required": [],
+      "missing_optional": [
+        "CSS"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD043",
+      "title": "Backend Developer Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js"
+      ],
+      "nice_to_have_skills": [
+        "Git"
+      ],
+      "model_tags": [
+        "Node",
+        "Git"
+      ],
+      "right_tags": [],
+      "wrong_tags": [
+        "Node",
+        "Git"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Node",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Node.js"
+        },
+        {
+          "tag": "Git",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js"
+      ],
+      "missing_optional": [
+        "Git"
+      ],
+      "tagged_optional": [
+        "Git"
+      ]
+    },
+    {
+      "jd_id": "JD044",
+      "title": "Content Writer Intern",
+      "company": "Orbit Logistics",
+      "required_skills": [
+        "SEO",
+        "Content Writing",
+        "Copy Editing"
+      ],
+      "nice_to_have_skills": [
+        "Research"
+      ],
+      "model_tags": [
+        "SAP",
+        "Research",
+        "Content Writing",
+        "SEO"
+      ],
+      "right_tags": [
+        "Content Writing",
+        "SEO"
+      ],
+      "wrong_tags": [
+        "SAP",
+        "Research"
+      ],
+      "wrong_details": [
+        {
+          "tag": "SAP",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        },
+        {
+          "tag": "Research",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Copy Editing"
+      ],
+      "missing_optional": [
+        "Research"
+      ],
+      "tagged_optional": [
+        "Research"
+      ]
+    },
+    {
+      "jd_id": "JD045",
+      "title": "Marketing Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "Copywriting",
+        "Email Marketing",
+        "Social Media Marketing"
+      ],
+      "nice_to_have_skills": [
+        "Canva"
+      ],
+      "model_tags": [
+        "Email Marketing",
+        "Social Media"
+      ],
+      "right_tags": [
+        "Email Marketing"
+      ],
+      "wrong_tags": [
+        "Social Media"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Social Media",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Social Media Marketing"
+        }
+      ],
+      "missing_required": [
+        "Copywriting",
+        "Social Media Marketing"
+      ],
+      "missing_optional": [
+        "Canva"
+      ],
+      "tagged_optional": []
+    },
+    {
+      "jd_id": "JD046",
+      "title": "UI/UX Design Intern",
+      "company": "Kite Learning",
+      "required_skills": [
+        "User Research",
+        "Design Systems",
+        "Figma",
+        "Prototyping"
+      ],
+      "nice_to_have_skills": [
+        "Wireframing"
+      ],
+      "model_tags": [
+        "Wireframing",
+        "Prototyping",
+        "User Research",
+        "Problem Solving"
+      ],
+      "right_tags": [
+        "Prototyping",
+        "User Research"
+      ],
+      "wrong_tags": [
+        "Wireframing",
+        "Problem Solving"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Wireframing",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "Problem Solving",
+          "reason": "oov_soft_skill",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Design Systems",
+        "Figma"
+      ],
+      "missing_optional": [
+        "Wireframing"
+      ],
+      "tagged_optional": [
+        "Wireframing"
+      ]
+    },
+    {
+      "jd_id": "JD047",
+      "title": "Finance Intern",
+      "company": "Orbit Logistics",
+      "required_skills": [
+        "Tally",
+        "Financial Modelling",
+        "GST",
+        "Microsoft Excel"
+      ],
+      "nice_to_have_skills": [
+        "Accounting"
+      ],
+      "model_tags": [
+        "Accounting",
+        "Excel",
+        "SAP",
+        "Tally",
+        "GST",
+        "Financial Modeling"
+      ],
+      "right_tags": [
+        "Tally",
+        "GST"
+      ],
+      "wrong_tags": [
+        "Accounting",
+        "Excel",
+        "SAP",
+        "Financial Modeling"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Accounting",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "Excel",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Microsoft Excel"
+        },
+        {
+          "tag": "SAP",
+          "reason": "company_prior_hallucination",
+          "canonical_target": null
+        },
+        {
+          "tag": "Financial Modeling",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Financial Modelling"
+        }
+      ],
+      "missing_required": [
+        "Financial Modelling",
+        "Microsoft Excel"
+      ],
+      "missing_optional": [
+        "Accounting"
+      ],
+      "tagged_optional": [
+        "Accounting"
+      ]
+    },
+    {
+      "jd_id": "JD048",
+      "title": "Machine Learning Intern",
+      "company": "Saffron Foods",
+      "required_skills": [
+        "Pandas",
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Statistics"
+      ],
+      "nice_to_have_skills": [
+        "PyTorch"
+      ],
+      "model_tags": [
+        "PyTorch",
+        "SQL",
+        "Statistics",
+        "Python",
+        "Pandas",
+        "ML"
+      ],
+      "right_tags": [
+        "SQL",
+        "Statistics",
+        "Python",
+        "Pandas"
+      ],
+      "wrong_tags": [
+        "PyTorch",
+        "ML"
+      ],
+      "wrong_details": [
+        {
+          "tag": "PyTorch",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "ML",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Machine Learning"
+        }
+      ],
+      "missing_required": [
+        "Machine Learning"
+      ],
+      "missing_optional": [
+        "PyTorch"
+      ],
+      "tagged_optional": [
+        "PyTorch"
+      ]
+    },
+    {
+      "jd_id": "JD049",
+      "title": "Customer Support Intern",
+      "company": "Pebble Health",
+      "required_skills": [
+        "Microsoft Excel",
+        "Customer Support",
+        "Written English"
+      ],
+      "nice_to_have_skills": [
+        "Zendesk"
+      ],
+      "model_tags": [
+        "Written English",
+        "Zendesk"
+      ],
+      "right_tags": [
+        "Written English"
+      ],
+      "wrong_tags": [
+        "Zendesk"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Zendesk",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        }
+      ],
+      "missing_required": [
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "missing_optional": [
+        "Zendesk"
+      ],
+      "tagged_optional": [
+        "Zendesk"
+      ]
+    },
+    {
+      "jd_id": "JD050",
+      "title": "HR Intern",
+      "company": "Vayu Mobility",
+      "required_skills": [
+        "HR Operations",
+        "Microsoft Excel",
+        "Recruiting"
+      ],
+      "nice_to_have_skills": [
+        "Interviewing"
+      ],
+      "model_tags": [
+        "Interviewing",
+        "Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "right_tags": [
+        "HR Operations",
+        "Recruiting"
+      ],
+      "wrong_tags": [
+        "Interviewing",
+        "Excel"
+      ],
+      "wrong_details": [
+        {
+          "tag": "Interviewing",
+          "reason": "optional_as_flat_tag",
+          "canonical_target": null
+        },
+        {
+          "tag": "Excel",
+          "reason": "non_canonical_alias",
+          "canonical_target": "Microsoft Excel"
+        }
+      ],
+      "missing_required": [
+        "Microsoft Excel"
+      ],
+      "missing_optional": [
+        "Interviewing"
+      ],
+      "tagged_optional": [
+        "Interviewing"
+      ]
+    }
+  ],
+  "failure_patterns": [
+    {
+      "pattern_id": "P1_TAXONOMY_DRIFT",
+      "title": "Unconstrained Generation & Taxonomy Drift",
+      "count": 34,
+      "affected_jd_count": 26,
+      "affected_jd_ids": [
+        "JD001",
+        "JD003",
+        "JD007",
+        "JD008",
+        "JD011",
+        "JD013",
+        "JD015",
+        "JD017",
+        "JD019",
+        "JD020",
+        "JD022",
+        "JD023",
+        "JD025",
+        "JD026",
+        "JD027",
+        "JD030",
+        "JD031",
+        "JD033",
+        "JD039",
+        "JD040",
+        "JD043",
+        "JD045",
+        "JD046",
+        "JD047",
+        "JD048",
+        "JD050"
+      ],
+      "mechanism": "Decoder emits tags outside the canonical list: 16 generic soft skills (triggered partly by team boilerplate) and 18 unnormalized surface aliases (e.g., Node, Excel, Financial Modeling, ML) that also create 18 canonical misses.",
+      "examples": [
+        {
+          "jd_id": "JD003",
+          "title": "Backend Developer Intern",
+          "company": "Vayu Mobility",
+          "evidence": "OOV soft skills: Leadership; unnormalized aliases: Node -> Node.js"
+        },
+        {
+          "jd_id": "JD023",
+          "title": "Backend Developer Intern",
+          "company": "Pebble Health",
+          "evidence": "OOV soft skills: Communication; unnormalized aliases: Node -> Node.js, API -> REST APIs"
+        },
+        {
+          "jd_id": "JD047",
+          "title": "Finance Intern",
+          "company": "Orbit Logistics",
+          "evidence": "unnormalized aliases: Excel -> Microsoft Excel, Financial Modeling -> Financial Modelling"
+        }
+      ]
+    },
+    {
+      "pattern_id": "P2_COMPANY_PRIOR_BIAS",
+      "title": "Company-Name / Domain-Prior Hallucinations",
+      "count": 12,
+      "affected_jd_count": 12,
+      "affected_jd_ids": [
+        "JD004",
+        "JD005",
+        "JD007",
+        "JD012",
+        "JD018",
+        "JD025",
+        "JD030",
+        "JD035",
+        "JD040",
+        "JD041",
+        "JD044",
+        "JD047"
+      ],
+      "mechanism": "Model hallucinates canonical technical skills strongly correlated with employer names (Kosha Fintech->Blockchain, Lumen Cloud Systems->Kubernetes, Nimbus AI Labs->Machine Learning, Orbit Logistics->SAP) despite zero mention in JD text.",
+      "examples": [
+        {
+          "jd_id": "JD004",
+          "title": "Content Writer Intern",
+          "company": "Orbit Logistics",
+          "evidence": "Company 'Orbit Logistics' (Content Writer Intern) injected unmentioned tag: SAP"
+        },
+        {
+          "jd_id": "JD007",
+          "title": "Finance Intern",
+          "company": "Lumen Cloud Systems",
+          "evidence": "Company 'Lumen Cloud Systems' (Finance Intern) injected unmentioned tag: Kubernetes"
+        },
+        {
+          "jd_id": "JD030",
+          "title": "HR Intern",
+          "company": "Kosha Fintech",
+          "evidence": "Company 'Kosha Fintech' (HR Intern) injected unmentioned tag: Blockchain"
+        }
+      ]
+    },
+    {
+      "pattern_id": "P3_TIER_CONFLATION_AND_DROPS",
+      "title": "Requirement-Tier Conflation & Extraction Drops",
+      "count": 45,
+      "affected_jd_count": 32,
+      "affected_jd_ids": [
+        "JD002",
+        "JD003",
+        "JD004",
+        "JD005",
+        "JD008",
+        "JD009",
+        "JD010",
+        "JD011",
+        "JD013",
+        "JD014",
+        "JD015",
+        "JD016",
+        "JD019",
+        "JD022",
+        "JD023",
+        "JD027",
+        "JD028",
+        "JD029",
+        "JD034",
+        "JD035",
+        "JD038",
+        "JD039",
+        "JD040",
+        "JD041",
+        "JD043",
+        "JD044",
+        "JD045",
+        "JD046",
+        "JD047",
+        "JD048",
+        "JD049",
+        "JD050"
+      ],
+      "mechanism": "Model omits 25 explicitly stated required skills (especially in 'You will use... every day' clauses and multi-word names) while inconsistently emitting 20/50 nice-to-have skills as flat tags, conflating bonus preferences with hard gates.",
+      "examples": [
+        {
+          "jd_id": "JD010",
+          "title": "HR Intern",
+          "company": "Tarang Media",
+          "evidence": "dropped required: Interviewing, HR Operations"
+        },
+        {
+          "jd_id": "JD043",
+          "title": "Backend Developer Intern",
+          "company": "Pebble Health",
+          "evidence": "dropped required: REST APIs, PostgreSQL; flat-tagged nice-to-have: Git"
+        },
+        {
+          "jd_id": "JD046",
+          "title": "UI/UX Design Intern",
+          "company": "Kite Learning",
+          "evidence": "dropped required: Design Systems, Figma; flat-tagged nice-to-have: Wireframing"
+        }
+      ]
+    }
+  ],
+  "remediation": {
+    "baseline_required_strict": {
+      "mode": "required_strict",
+      "total_jds": 50,
+      "total_predicted": 200,
+      "total_expected_for_recall": 177,
+      "right_count": 134,
+      "wrong_count": 66,
+      "missing_count": 43,
+      "precision": 0.67,
+      "recall": 0.757062,
+      "miss_rate": 0.242938,
+      "f1": 0.710875,
+      "perfect_jd_count": 7
+    },
+    "baseline_optional_tolerant": {
+      "mode": "optional_tolerant_strict",
+      "total_jds": 50,
+      "total_predicted": 200,
+      "total_expected_for_recall": 177,
+      "right_count": 154,
+      "wrong_count": 46,
+      "missing_count": 43,
+      "precision": 0.77,
+      "recall": 0.757062,
+      "miss_rate": 0.242938,
+      "f1": 0.763476,
+      "perfect_jd_count": 9
+    },
+    "fixed_flat_required_strict": {
+      "mode": "required_strict",
+      "total_jds": 50,
+      "total_predicted": 172,
+      "total_expected_for_recall": 177,
+      "right_count": 152,
+      "wrong_count": 20,
+      "missing_count": 25,
+      "precision": 0.883721,
+      "recall": 0.858757,
+      "miss_rate": 0.141243,
+      "f1": 0.87106,
+      "perfect_jd_count": 18
+    },
+    "fixed_flat_optional_tolerant": {
+      "mode": "optional_tolerant_strict",
+      "total_jds": 50,
+      "total_predicted": 172,
+      "total_expected_for_recall": 177,
+      "right_count": 172,
+      "wrong_count": 0,
+      "missing_count": 25,
+      "precision": 1.0,
+      "recall": 0.858757,
+      "miss_rate": 0.141243,
+      "f1": 0.924012,
+      "perfect_jd_count": 30
+    },
+    "fixed_tiered_required_strict": {
+      "mode": "required_strict",
+      "total_jds": 50,
+      "total_predicted": 152,
+      "total_expected_for_recall": 177,
+      "right_count": 152,
+      "wrong_count": 0,
+      "missing_count": 25,
+      "precision": 1.0,
+      "recall": 0.858757,
+      "miss_rate": 0.141243,
+      "f1": 0.924012,
+      "perfect_jd_count": 30
+    },
+    "oov_dropped": 16,
+    "company_priors_dropped": 12,
+    "aliases_recovered": 18,
+    "optional_separated": 20
+  },
+  "remediated_rows": [
+    {
+      "jd_id": "JD001",
+      "raw_tags": [
+        "Statistics",
+        "Microsoft Excel",
+        "Teamwork",
+        "Python"
+      ],
+      "cleaned_tags": [
+        "Statistics",
+        "Microsoft Excel",
+        "Python"
+      ],
+      "required_tags": [
+        "Statistics",
+        "Microsoft Excel",
+        "Python"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Teamwork"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD002",
+      "raw_tags": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "cleaned_tags": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "required_tags": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD003",
+      "raw_tags": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node",
+        "Leadership",
+        "Docker"
+      ],
+      "cleaned_tags": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js",
+        "Docker"
+      ],
+      "required_tags": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js",
+        "Docker"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Leadership"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Node": "Node.js"
+      }
+    },
+    {
+      "jd_id": "JD004",
+      "raw_tags": [
+        "SEO",
+        "WordPress",
+        "Research",
+        "Content Writing",
+        "SAP"
+      ],
+      "cleaned_tags": [
+        "SEO",
+        "WordPress",
+        "Research",
+        "Content Writing"
+      ],
+      "required_tags": [
+        "WordPress",
+        "Research",
+        "Content Writing"
+      ],
+      "optional_tags": [
+        "SEO"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "SAP"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD005",
+      "raw_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva",
+        "Copywriting",
+        "Machine Learning",
+        "Social Media Marketing"
+      ],
+      "cleaned_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva",
+        "Copywriting",
+        "Social Media Marketing"
+      ],
+      "required_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva",
+        "Copywriting"
+      ],
+      "optional_tags": [
+        "Social Media Marketing"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "Machine Learning"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD006",
+      "raw_tags": [
+        "Design Systems",
+        "User Research",
+        "Wireframing",
+        "Figma"
+      ],
+      "cleaned_tags": [
+        "Design Systems",
+        "User Research",
+        "Wireframing",
+        "Figma"
+      ],
+      "required_tags": [
+        "Design Systems",
+        "User Research",
+        "Wireframing",
+        "Figma"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD007",
+      "raw_tags": [
+        "Financial Modeling",
+        "Accounting",
+        "Microsoft Excel",
+        "GST",
+        "Kubernetes"
+      ],
+      "cleaned_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Microsoft Excel",
+        "GST"
+      ],
+      "required_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Microsoft Excel",
+        "GST"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "Kubernetes"
+      ],
+      "normalized_aliases": {
+        "Financial Modeling": "Financial Modelling"
+      }
+    },
+    {
+      "jd_id": "JD008",
+      "raw_tags": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "Time Management",
+        "PyTorch"
+      ],
+      "cleaned_tags": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "PyTorch"
+      ],
+      "required_tags": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "PyTorch"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Time Management"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD009",
+      "raw_tags": [
+        "Zendesk",
+        "Customer Support",
+        "Written English"
+      ],
+      "cleaned_tags": [
+        "Zendesk",
+        "Customer Support",
+        "Written English"
+      ],
+      "required_tags": [
+        "Customer Support",
+        "Written English"
+      ],
+      "optional_tags": [
+        "Zendesk"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD010",
+      "raw_tags": [
+        "Recruiting"
+      ],
+      "cleaned_tags": [
+        "Recruiting"
+      ],
+      "required_tags": [
+        "Recruiting"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD011",
+      "raw_tags": [
+        "SQL",
+        "Power BI",
+        "Data Cleaning",
+        "Leadership",
+        "Python",
+        "Tableau",
+        "Microsoft Excel"
+      ],
+      "cleaned_tags": [
+        "SQL",
+        "Power BI",
+        "Data Cleaning",
+        "Python",
+        "Tableau",
+        "Microsoft Excel"
+      ],
+      "required_tags": [
+        "SQL",
+        "Power BI",
+        "Data Cleaning",
+        "Tableau",
+        "Microsoft Excel"
+      ],
+      "optional_tags": [
+        "Python"
+      ],
+      "dropped_oov": [
+        "Leadership"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD012",
+      "raw_tags": [
+        "TypeScript",
+        "Kubernetes",
+        "CSS",
+        "Git"
+      ],
+      "cleaned_tags": [
+        "TypeScript",
+        "CSS",
+        "Git"
+      ],
+      "required_tags": [
+        "TypeScript",
+        "CSS",
+        "Git"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "Kubernetes"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD013",
+      "raw_tags": [
+        "Problem Solving",
+        "Python",
+        "Node"
+      ],
+      "cleaned_tags": [
+        "Python",
+        "Node.js"
+      ],
+      "required_tags": [
+        "Python",
+        "Node.js"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Problem Solving"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Node": "Node.js"
+      }
+    },
+    {
+      "jd_id": "JD014",
+      "raw_tags": [
+        "Research",
+        "SEO"
+      ],
+      "cleaned_tags": [
+        "Research",
+        "SEO"
+      ],
+      "required_tags": [
+        "Research",
+        "SEO"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD015",
+      "raw_tags": [
+        "Email Marketing",
+        "Copywriting",
+        "Leadership",
+        "Google Analytics"
+      ],
+      "cleaned_tags": [
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics"
+      ],
+      "required_tags": [
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Leadership"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD016",
+      "raw_tags": [
+        "Prototyping",
+        "Design Systems"
+      ],
+      "cleaned_tags": [
+        "Prototyping",
+        "Design Systems"
+      ],
+      "required_tags": [
+        "Prototyping",
+        "Design Systems"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD017",
+      "raw_tags": [
+        "Tally",
+        "Accounting",
+        "Financial Modeling"
+      ],
+      "cleaned_tags": [
+        "Tally",
+        "Accounting",
+        "Financial Modelling"
+      ],
+      "required_tags": [
+        "Tally",
+        "Accounting",
+        "Financial Modelling"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Financial Modeling": "Financial Modelling"
+      }
+    },
+    {
+      "jd_id": "JD018",
+      "raw_tags": [
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "Blockchain"
+      ],
+      "cleaned_tags": [
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "PyTorch"
+      ],
+      "required_tags": [
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "PyTorch"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "Blockchain"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD019",
+      "raw_tags": [
+        "Microsoft Excel",
+        "Teamwork",
+        "Customer Support"
+      ],
+      "cleaned_tags": [
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "required_tags": [
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Teamwork"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD020",
+      "raw_tags": [
+        "Recruiting",
+        "Interviewing",
+        "Excel"
+      ],
+      "cleaned_tags": [
+        "Recruiting",
+        "Interviewing",
+        "Microsoft Excel"
+      ],
+      "required_tags": [
+        "Recruiting",
+        "Interviewing",
+        "Microsoft Excel"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Excel": "Microsoft Excel"
+      }
+    },
+    {
+      "jd_id": "JD021",
+      "raw_tags": [
+        "Tableau",
+        "Data Cleaning",
+        "SQL",
+        "Statistics"
+      ],
+      "cleaned_tags": [
+        "Tableau",
+        "Data Cleaning",
+        "SQL",
+        "Statistics"
+      ],
+      "required_tags": [
+        "Tableau",
+        "Data Cleaning",
+        "SQL",
+        "Statistics"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD022",
+      "raw_tags": [
+        "Git",
+        "React",
+        "CSS",
+        "TypeScript",
+        "JS"
+      ],
+      "cleaned_tags": [
+        "Git",
+        "React",
+        "CSS",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "required_tags": [
+        "React",
+        "CSS",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "optional_tags": [
+        "Git"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "JS": "JavaScript"
+      }
+    },
+    {
+      "jd_id": "JD023",
+      "raw_tags": [
+        "Node",
+        "Docker",
+        "API",
+        "Python",
+        "PostgreSQL",
+        "Communication"
+      ],
+      "cleaned_tags": [
+        "Node.js",
+        "Docker",
+        "REST APIs",
+        "Python",
+        "PostgreSQL"
+      ],
+      "required_tags": [
+        "Node.js",
+        "Docker",
+        "REST APIs",
+        "Python"
+      ],
+      "optional_tags": [
+        "PostgreSQL"
+      ],
+      "dropped_oov": [
+        "Communication"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Node": "Node.js",
+        "API": "REST APIs"
+      }
+    },
+    {
+      "jd_id": "JD024",
+      "raw_tags": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "cleaned_tags": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "required_tags": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD025",
+      "raw_tags": [
+        "Email Marketing",
+        "Leadership",
+        "Google Analytics",
+        "Kubernetes",
+        "Canva"
+      ],
+      "cleaned_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva"
+      ],
+      "required_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Leadership"
+      ],
+      "dropped_ungrounded": [
+        "Kubernetes"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD026",
+      "raw_tags": [
+        "Leadership",
+        "Design Systems",
+        "Wireframing",
+        "Figma"
+      ],
+      "cleaned_tags": [
+        "Design Systems",
+        "Wireframing",
+        "Figma"
+      ],
+      "required_tags": [
+        "Design Systems",
+        "Wireframing",
+        "Figma"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Leadership"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD027",
+      "raw_tags": [
+        "Problem Solving",
+        "Tally",
+        "Financial Modeling"
+      ],
+      "cleaned_tags": [
+        "Tally",
+        "Financial Modelling"
+      ],
+      "required_tags": [
+        "Tally",
+        "Financial Modelling"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Problem Solving"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Financial Modeling": "Financial Modelling"
+      }
+    },
+    {
+      "jd_id": "JD028",
+      "raw_tags": [
+        "Pandas",
+        "Python",
+        "PyTorch"
+      ],
+      "cleaned_tags": [
+        "Pandas",
+        "Python",
+        "PyTorch"
+      ],
+      "required_tags": [
+        "Pandas",
+        "PyTorch"
+      ],
+      "optional_tags": [
+        "Python"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD029",
+      "raw_tags": [
+        "Microsoft Excel",
+        "Written English",
+        "Customer Support"
+      ],
+      "cleaned_tags": [
+        "Microsoft Excel",
+        "Written English",
+        "Customer Support"
+      ],
+      "required_tags": [
+        "Microsoft Excel",
+        "Written English"
+      ],
+      "optional_tags": [
+        "Customer Support"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD030",
+      "raw_tags": [
+        "Excel",
+        "Recruiting",
+        "HR Operations",
+        "Blockchain",
+        "Leadership"
+      ],
+      "cleaned_tags": [
+        "Microsoft Excel",
+        "Recruiting",
+        "HR Operations"
+      ],
+      "required_tags": [
+        "Microsoft Excel",
+        "Recruiting",
+        "HR Operations"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Leadership"
+      ],
+      "dropped_ungrounded": [
+        "Blockchain"
+      ],
+      "normalized_aliases": {
+        "Excel": "Microsoft Excel"
+      }
+    },
+    {
+      "jd_id": "JD031",
+      "raw_tags": [
+        "Data Cleaning",
+        "Python",
+        "Communication",
+        "Excel",
+        "Statistics"
+      ],
+      "cleaned_tags": [
+        "Data Cleaning",
+        "Python",
+        "Microsoft Excel",
+        "Statistics"
+      ],
+      "required_tags": [
+        "Data Cleaning",
+        "Python",
+        "Microsoft Excel",
+        "Statistics"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [
+        "Communication"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Excel": "Microsoft Excel"
+      }
+    },
+    {
+      "jd_id": "JD032",
+      "raw_tags": [
+        "HTML",
+        "Git",
+        "React",
+        "JavaScript"
+      ],
+      "cleaned_tags": [
+        "HTML",
+        "Git",
+        "React",
+        "JavaScript"
+      ],
+      "required_tags": [
+        "HTML",
+        "Git",
+        "React",
+        "JavaScript"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD033",
+      "raw_tags": [
+        "Node.js",
+        "Postgres",
+        "Python",
+        "Git"
+      ],
+      "cleaned_tags": [
+        "Node.js",
+        "PostgreSQL",
+        "Python",
+        "Git"
+      ],
+      "required_tags": [
+        "Node.js",
+        "PostgreSQL",
+        "Python",
+        "Git"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Postgres": "PostgreSQL"
+      }
+    },
+    {
+      "jd_id": "JD034",
+      "raw_tags": [
+        "WordPress",
+        "Content Writing",
+        "Research",
+        "SEO"
+      ],
+      "cleaned_tags": [
+        "WordPress",
+        "Content Writing",
+        "Research",
+        "SEO"
+      ],
+      "required_tags": [
+        "WordPress",
+        "Content Writing",
+        "Research"
+      ],
+      "optional_tags": [
+        "SEO"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD035",
+      "raw_tags": [
+        "Google Analytics",
+        "Canva",
+        "Blockchain",
+        "Email Marketing",
+        "Social Media Marketing",
+        "Copywriting"
+      ],
+      "cleaned_tags": [
+        "Google Analytics",
+        "Canva",
+        "Email Marketing",
+        "Social Media Marketing",
+        "Copywriting"
+      ],
+      "required_tags": [
+        "Google Analytics",
+        "Canva",
+        "Email Marketing",
+        "Copywriting"
+      ],
+      "optional_tags": [
+        "Social Media Marketing"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "Blockchain"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD036",
+      "raw_tags": [
+        "Wireframing",
+        "Figma",
+        "User Research"
+      ],
+      "cleaned_tags": [
+        "Wireframing",
+        "Figma",
+        "User Research"
+      ],
+      "required_tags": [
+        "Wireframing",
+        "Figma",
+        "User Research"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD037",
+      "raw_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Tally"
+      ],
+      "cleaned_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Tally"
+      ],
+      "required_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Tally"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD038",
+      "raw_tags": [
+        "SQL",
+        "Python",
+        "Machine Learning",
+        "Pandas",
+        "PyTorch",
+        "Statistics"
+      ],
+      "cleaned_tags": [
+        "SQL",
+        "Python",
+        "Machine Learning",
+        "Pandas",
+        "PyTorch",
+        "Statistics"
+      ],
+      "required_tags": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "PyTorch",
+        "Statistics"
+      ],
+      "optional_tags": [
+        "Machine Learning"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD039",
+      "raw_tags": [
+        "Zendesk",
+        "Written English",
+        "Microsoft Excel",
+        "Teamwork",
+        "Customer Support"
+      ],
+      "cleaned_tags": [
+        "Zendesk",
+        "Written English",
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "required_tags": [
+        "Written English",
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "optional_tags": [
+        "Zendesk"
+      ],
+      "dropped_oov": [
+        "Teamwork"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD040",
+      "raw_tags": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing",
+        "Leadership",
+        "SAP",
+        "HR Operations"
+      ],
+      "cleaned_tags": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing",
+        "HR Operations"
+      ],
+      "required_tags": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing"
+      ],
+      "optional_tags": [
+        "HR Operations"
+      ],
+      "dropped_oov": [
+        "Leadership"
+      ],
+      "dropped_ungrounded": [
+        "SAP"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD041",
+      "raw_tags": [
+        "Machine Learning",
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "cleaned_tags": [
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "required_tags": [
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "Machine Learning"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD042",
+      "raw_tags": [
+        "JavaScript",
+        "Git",
+        "React"
+      ],
+      "cleaned_tags": [
+        "JavaScript",
+        "Git",
+        "React"
+      ],
+      "required_tags": [
+        "JavaScript",
+        "Git",
+        "React"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD043",
+      "raw_tags": [
+        "Node",
+        "Git"
+      ],
+      "cleaned_tags": [
+        "Node.js",
+        "Git"
+      ],
+      "required_tags": [
+        "Node.js"
+      ],
+      "optional_tags": [
+        "Git"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Node": "Node.js"
+      }
+    },
+    {
+      "jd_id": "JD044",
+      "raw_tags": [
+        "SAP",
+        "Research",
+        "Content Writing",
+        "SEO"
+      ],
+      "cleaned_tags": [
+        "Research",
+        "Content Writing",
+        "SEO"
+      ],
+      "required_tags": [
+        "Content Writing",
+        "SEO"
+      ],
+      "optional_tags": [
+        "Research"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "SAP"
+      ],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD045",
+      "raw_tags": [
+        "Email Marketing",
+        "Social Media"
+      ],
+      "cleaned_tags": [
+        "Email Marketing",
+        "Social Media Marketing"
+      ],
+      "required_tags": [
+        "Email Marketing",
+        "Social Media Marketing"
+      ],
+      "optional_tags": [],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Social Media": "Social Media Marketing"
+      }
+    },
+    {
+      "jd_id": "JD046",
+      "raw_tags": [
+        "Wireframing",
+        "Prototyping",
+        "User Research",
+        "Problem Solving"
+      ],
+      "cleaned_tags": [
+        "Wireframing",
+        "Prototyping",
+        "User Research"
+      ],
+      "required_tags": [
+        "Prototyping",
+        "User Research"
+      ],
+      "optional_tags": [
+        "Wireframing"
+      ],
+      "dropped_oov": [
+        "Problem Solving"
+      ],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD047",
+      "raw_tags": [
+        "Accounting",
+        "Excel",
+        "SAP",
+        "Tally",
+        "GST",
+        "Financial Modeling"
+      ],
+      "cleaned_tags": [
+        "Accounting",
+        "Microsoft Excel",
+        "Tally",
+        "GST",
+        "Financial Modelling"
+      ],
+      "required_tags": [
+        "Microsoft Excel",
+        "Tally",
+        "GST",
+        "Financial Modelling"
+      ],
+      "optional_tags": [
+        "Accounting"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [
+        "SAP"
+      ],
+      "normalized_aliases": {
+        "Excel": "Microsoft Excel",
+        "Financial Modeling": "Financial Modelling"
+      }
+    },
+    {
+      "jd_id": "JD048",
+      "raw_tags": [
+        "PyTorch",
+        "SQL",
+        "Statistics",
+        "Python",
+        "Pandas",
+        "ML"
+      ],
+      "cleaned_tags": [
+        "PyTorch",
+        "SQL",
+        "Statistics",
+        "Python",
+        "Pandas",
+        "Machine Learning"
+      ],
+      "required_tags": [
+        "SQL",
+        "Statistics",
+        "Python",
+        "Pandas",
+        "Machine Learning"
+      ],
+      "optional_tags": [
+        "PyTorch"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "ML": "Machine Learning"
+      }
+    },
+    {
+      "jd_id": "JD049",
+      "raw_tags": [
+        "Written English",
+        "Zendesk"
+      ],
+      "cleaned_tags": [
+        "Written English",
+        "Zendesk"
+      ],
+      "required_tags": [
+        "Written English"
+      ],
+      "optional_tags": [
+        "Zendesk"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {}
+    },
+    {
+      "jd_id": "JD050",
+      "raw_tags": [
+        "Interviewing",
+        "Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "cleaned_tags": [
+        "Interviewing",
+        "Microsoft Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "required_tags": [
+        "Microsoft Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "optional_tags": [
+        "Interviewing"
+      ],
+      "dropped_oov": [],
+      "dropped_ungrounded": [],
+      "normalized_aliases": {
+        "Excel": "Microsoft Excel"
+      }
+    }
+  ]
+}
