@@ -1,5 +1,6 @@
 {
   "taxonomy_size": 54,
+  "alias_count": 8,
   "total_jds": 50,
   "primary_metrics": {
     "mode": "required_strict",
@@ -258,9 +259,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "SEO"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "SEO"
       ]
@@ -309,9 +308,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "Social Media Marketing"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Social Media Marketing"
       ]
@@ -477,9 +474,7 @@
       "missing_required": [
         "Microsoft Excel"
       ],
-      "missing_optional": [
-        "Zendesk"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Zendesk"
       ]
@@ -560,9 +555,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "Python"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Python"
       ]
@@ -991,9 +984,7 @@
         "HTML",
         "JavaScript"
       ],
-      "missing_optional": [
-        "Git"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Git"
       ]
@@ -1055,9 +1046,7 @@
         "Node.js",
         "REST APIs"
       ],
-      "missing_optional": [
-        "PostgreSQL"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "PostgreSQL"
       ]
@@ -1258,9 +1247,7 @@
       "missing_required": [
         "Machine Learning"
       ],
-      "missing_optional": [
-        "Python"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Python"
       ]
@@ -1299,9 +1286,7 @@
       "missing_required": [
         "Zendesk"
       ],
-      "missing_optional": [
-        "Customer Support"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Customer Support"
       ]
@@ -1517,9 +1502,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "SEO"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "SEO"
       ]
@@ -1568,9 +1551,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "Social Media Marketing"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Social Media Marketing"
       ]
@@ -1675,9 +1656,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "Machine Learning"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Machine Learning"
       ]
@@ -1723,9 +1702,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "Zendesk"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Zendesk"
       ]
@@ -1778,9 +1755,7 @@
         }
       ],
       "missing_required": [],
-      "missing_optional": [
-        "HR Operations"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "HR Operations"
       ]
@@ -1892,9 +1867,7 @@
         "PostgreSQL",
         "Node.js"
       ],
-      "missing_optional": [
-        "Git"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Git"
       ]
@@ -1940,9 +1913,7 @@
       "missing_required": [
         "Copy Editing"
       ],
-      "missing_optional": [
-        "Research"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Research"
       ]
@@ -2028,9 +1999,7 @@
         "Design Systems",
         "Figma"
       ],
-      "missing_optional": [
-        "Wireframing"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Wireframing"
       ]
@@ -2092,9 +2061,7 @@
         "Financial Modelling",
         "Microsoft Excel"
       ],
-      "missing_optional": [
-        "Accounting"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Accounting"
       ]
@@ -2146,9 +2113,7 @@
       "missing_required": [
         "Machine Learning"
       ],
-      "missing_optional": [
-        "PyTorch"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "PyTorch"
       ]
@@ -2186,9 +2151,7 @@
         "Microsoft Excel",
         "Customer Support"
       ],
-      "missing_optional": [
-        "Zendesk"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Zendesk"
       ]
@@ -2234,9 +2197,7 @@
       "missing_required": [
         "Microsoft Excel"
       ],
-      "missing_optional": [
-        "Interviewing"
-      ],
+      "missing_optional": [],
       "tagged_optional": [
         "Interviewing"
       ]

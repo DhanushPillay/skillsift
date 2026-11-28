@@ -157,17 +157,21 @@ def _failure_table(report: AuditBundleReport) -> Table:
     p1 = patterns["P1_TAXONOMY_DRIFT"]
     p2 = patterns["P2_COMPANY_PRIOR_BIAS"]
     drops = report.remediation.fixed_tiered_required_strict.missing_count
-    opt_n = report.wrong_breakdown.get(WrongTagReason.OPTIONAL_AS_FLAT_TAG, 0)
+    b = report.wrong_breakdown
+    oov = b.get(WrongTagReason.OOV_SOFT_SKILL, 0)
+    aliases = b.get(WrongTagReason.NON_CANONICAL_ALIAS, 0)
+    opt_n = b.get(WrongTagReason.OPTIONAL_AS_FLAT_TAG, 0)
+    alias_misses = report.remediation.aliases_recovered
 
     entries = (
         (
             "Taxonomy drift",
             f"{p1.count} tags",
             (
-                "16 out-of-taxonomy soft skills and 18 unnormalized aliases. "
+                f"{oov} out-of-taxonomy soft skills and {aliases} unnormalized aliases. "
                 "Examples: JD003 (Leadership, Node), JD023 (Communication, Node, API), "
-                "JD047 (Excel, Financial Modeling). The aliases also leave 18 canonical "
-                "skills missing."
+                f"JD047 (Excel, Financial Modeling). The aliases also leave {alias_misses} "
+                "canonical skills missing."
             ),
         ),
         (
@@ -183,8 +187,8 @@ def _failure_table(report: AuditBundleReport) -> Table:
             "Tier conflation and drops",
             f"{drops} drops + {opt_n} opt",
             (
-                "25 required skills never emitted, mostly in 'You will use ... every day' "
-                "clauses, plus 20 bonus skills tagged as if they were requirements. "
+                f"{drops} required skills never emitted, mostly in 'You will use ... every day' "
+                f"clauses, plus {opt_n} bonus skills tagged as if they were requirements. "
                 "Examples: JD010, JD043, JD046."
             ),
         ),
@@ -255,8 +259,9 @@ def render_one_page_writeup_pdf(report: AuditBundleReport, output_path: Path) ->
         "from the job title or company."
     )
     policy_text = (
-        "Synonyms: eight surface variants (Node, Excel, Financial Modeling, JS, API, Postgres, "
-        "Social Media, ML) do not match the canonical keys, so they count as wrong and their "
+        f"Synonyms: {report.alias_count} surface variants (Node, Excel, Financial Modeling, "
+        "JS, API, Postgres, Social Media, ML) do not match the canonical keys, so they count "
+        "as wrong and their "
         "canonical target counts as missing. Nice-to-haves: the model returns a flat list, so "
         "a bonus skill emitted as a tag reads like a hard requirement. Under the primary check "
         "it is wrong; omitting it is not a miss. Five sensitivity modes show how the result "
@@ -278,8 +283,9 @@ def render_one_page_writeup_pdf(report: AuditBundleReport, output_path: Path) ->
         f"{ft.missing_count} skills the model never emitted."
     )
     fix_text = (
-        "Add a closed-taxonomy gate after inference. It maps the eight aliases, drops tags "
-        "outside the 54-skill list, drops canonical tags with no match in the job text, and "
+        f"Add a closed-taxonomy gate after inference. It maps the {report.alias_count} aliases, "
+        f"drops tags outside the {report.taxonomy_size}-skill list, drops canonical tags with no "
+        "match in the job text, and "
         "splits required from bonus by cue. No retraining and no new model call. The gate "
         f"removes {r.oov_dropped} out-of-taxonomy tags and {r.company_priors_dropped} "
         f"company-prior tags, recovers {r.aliases_recovered} alias misses, and moves "

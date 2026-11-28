@@ -66,6 +66,16 @@ def parse_ground_truth(record: JDRecord, taxonomy: SkillTaxonomy) -> ParsedGroun
         msg = f"No required skills clause found in {record.jd_id}"
         raise ValueError(msg)
 
+    duplicates = [
+        f"{tier}:{skill}"
+        for tier, skills in buckets.items()
+        for skill in sorted(set(skills))
+        if skills.count(skill) > 1
+    ]
+    if duplicates:
+        msg = f"Duplicate skills inside a tier in {record.jd_id}: {duplicates}"
+        raise ValueError(msg)
+
     unknown = [
         s for s in (*buckets["required"], *buckets["optional"]) if not taxonomy.is_canonical(s)
     ]

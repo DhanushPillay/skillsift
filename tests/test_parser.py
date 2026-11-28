@@ -53,6 +53,19 @@ def test_unrecognized_skill_in_jd_raises_explicit_error() -> None:
         parse_ground_truth(bad_record, taxonomy)
 
 
+def test_duplicate_skill_inside_a_tier_raises_explicit_error() -> None:
+    taxonomy = SkillTaxonomy.from_files(SKILL_CSV, ALIASES_JSON)
+    duplicate_record = JDRecord(
+        jd_id="JD997",
+        title="Test Intern",
+        company="Test Co",
+        description="Required: Python and Python. Nice to have: SQL.",
+        model_tags=("Python",),
+    )
+    with pytest.raises(ValueError, match="Duplicate"):
+        parse_ground_truth(duplicate_record, taxonomy)
+
+
 def test_missing_required_clause_raises_explicit_error() -> None:
     taxonomy = SkillTaxonomy.from_files(SKILL_CSV, ALIASES_JSON)
     empty_record = JDRecord(

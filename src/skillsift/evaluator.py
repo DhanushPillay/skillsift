@@ -121,7 +121,7 @@ def evaluate_single_jd(
         skill for skill in truth.required_skills if skill not in matched_canonical
     )
     missing_optional = tuple(
-        skill for skill in truth.nice_to_have_skills if skill not in matched_canonical
+        skill for skill in truth.nice_to_have_skills if skill not in tagged_optional
     )
 
     return JDAuditRow(

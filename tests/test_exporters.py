@@ -61,6 +61,9 @@ def test_export_all_deliverables_and_enforce_one_page_pdf_and_anonymity(tmp_path
     payload = json.loads(json_path.read_text(encoding="utf-8"))
     assert payload["total_jds"] == 50
     assert payload["primary_metrics"]["right_count"] == 134
+    json_jd004 = next(row for row in payload["rows"] if row["jd_id"] == "JD004")
+    assert json_jd004["tagged_optional"] == ["SEO"]
+    assert json_jd004["missing_optional"] == []
 
     # 4. Verify writeup.pdf is strictly 1 page, contains key numbers, and leaks no PII
     pdf_path = outputs["writeup_pdf"]

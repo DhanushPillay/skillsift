@@ -7,7 +7,7 @@ SkillSift scores the model tags in `job-descriptions-tagged.csv` against the can
 - `data/raw/` holds the two input CSV files. We left them unchanged.
 - `data/taxonomy/aliases.json` holds the eight surface variants we found in the tags.
 - `src/skillsift/` holds the parser, evaluator, diagnostics, remediation gate, exporters, and CLI.
-- `tests/` holds 20 tests, including the anonymity and single-page PDF checks.
+- `tests/` holds 22 tests, including the anonymity and single-page PDF checks.
 - `submission/` holds the generated labels, workbook, write-up, JSON report, and tool disclosure.
 - The repository itself is the submission. No separate archive is needed.
 
@@ -18,7 +18,7 @@ uv sync --all-groups          # install runtime, lint, type, and test dependenci
 uv run ruff format --check .  # check formatting
 uv run ruff check .           # lint with the ALL rule set
 uv run ty check src/          # type check
-uv run pytest                 # 20 tests, coverage gate at 90%
+uv run pytest                 # 22 tests, coverage gate at 90%
 uv run skillsift run          # regenerate labels, workbook, JSON, and PDF
 uv run skillsift verify-pdf   # confirm the write-up is exactly one page
 ```

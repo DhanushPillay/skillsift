@@ -143,6 +143,7 @@ class AuditBundleReport(_FrozenModel):
     """Complete reproducible audit report spanning evaluation, failures, and fix."""
 
     taxonomy_size: int
+    alias_count: int
     total_jds: int
     primary_metrics: ModeMetrics
     sensitivity_metrics: tuple[ModeMetrics, ...]

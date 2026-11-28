@@ -61,6 +61,7 @@ def build_audit_report(
 
     return AuditBundleReport(
         taxonomy_size=len(taxonomy.skills),
+        alias_count=len(taxonomy.aliases),
         total_jds=len(records),
         primary_metrics=primary_metrics,
         sensitivity_metrics=sensitivity_metrics,

@@ -71,6 +71,18 @@ def test_sensitivity_modes_preserve_conservation_laws() -> None:
         assert 0.0 <= metrics.precision <= 1.0
 
 
+def test_primary_missing_optional_reflects_tagged_bonus() -> None:
+    taxonomy = SkillTaxonomy.from_files(SKILL_CSV, ALIASES_JSON)
+    records = load_job_descriptions(RAW_JDS)
+    truths = parse_all_ground_truths(records, taxonomy)
+
+    _, rows = evaluate_dataset(records, truths, taxonomy, ScoringMode.REQUIRED_STRICT)
+    jd004 = next(row for row in rows if row.jd_id == "JD004")
+
+    assert jd004.tagged_optional == ("SEO",)
+    assert jd004.missing_optional == ()
+
+
 def test_duplicate_required_tag_is_not_a_hallucination() -> None:
     taxonomy = SkillTaxonomy.from_files(SKILL_CSV, ALIASES_JSON)
     records = load_job_descriptions(RAW_JDS)

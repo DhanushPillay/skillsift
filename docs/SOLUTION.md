@@ -114,12 +114,12 @@ uv sync --all-groups          # install runtime, lint, type, and test dependenci
 uv run ruff format --check .  # check formatting
 uv run ruff check .           # lint with the ALL rule set
 uv run ty check src/          # type check
-uv run pytest                 # 20 tests, coverage gate at 90%
+uv run pytest                 # 22 tests, coverage gate at 90%
 uv run skillsift run          # regenerate labels, workbook, JSON, and PDF
 uv run skillsift verify-pdf   # confirm the write-up is exactly one page
 ```
 
-The run writes `submission/labels.csv`, `submission/labels.xlsx`, `submission/writeup.pdf`, and `submission/audit_summary.json`. The repository holds those four files plus the disclosure, source, tests, data, and this document. Generated caches and the local virtual environment are ignored.
+The run writes `submission/labels.csv`, `submission/labels.xlsx`, `submission/writeup.pdf`, and `submission/audit_summary.json`. It also writes a local zip at `dist/submission_bundle.zip`; that file is ignored by git and is not part of the repository submission. The repository holds the four submission files plus the disclosure, source, tests, data, and this document. Generated caches and the local virtual environment are ignored.
 
 `labels.csv` has one row per JD with the required skills, the bonus skills, every model tag, the right and wrong tags, the missing required skills, the reason for each wrong tag, the remediated tags, and per-JD precision and recall. `labels.xlsx` carries the same label columns plus summary, failure-pattern, and remediation sheets. `writeup.pdf` holds the one-page version of sections 3 to 6 above.
 
