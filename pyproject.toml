@@ -1,0 +1,88 @@
+[project]
+name = "skillsift"
+version = "0.1.0"
+description = "Production evaluation, failure diagnostics, and remediation pipeline for job-board skill tagging."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pydantic>=2.14.4",
+    "pypdf>=7.2.0",
+    "reportlab>=5.1.2",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+skillsift = "skillsift.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.10.6,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+    "ty>=0.0.112",
+]
+test = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.uv]
+default-groups = ["dev", "test"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "D",       # Docstring style enforced cleanly via review rather than rigid pydocstyle rules
+    "COM812",  # Conflicts with ruff formatter
+    "ISC001",  # Conflicts with ruff formatter
+    "CPY001",  # Repository is strictly anonymous per submission rules (no copyright headers)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = [
+    "S101",    # Allow assert statements in pytest tests
+    "PLR2004", # Allow literal metric constants in assertions
+    "ANN",     # Optional annotations in small test helpers
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = [
+    "--cov=skillsift",
+    "--cov-report=term-missing",
+    "--cov-fail-under=90",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["src/skillsift"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "if __name__ == .__main__.:",
+]
+
+[tool.ty.environment]
+python-version = "3.13"
+
+[tool.ty.terminal]
+error-on-warning = true
+
+[tool.ty.rules]
+possibly-unresolved-reference = "error"
+unused-ignore-comment = "warn"
