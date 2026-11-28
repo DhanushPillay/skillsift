@@ -3,7 +3,7 @@
 Per the submission instructions (*"You may use any tool you like. If a tool wrote part of it, say which part and what you changed"*), this document records how automated tools were used in producing this work sample.
 
 ## What Was Generated With AI Assistance
-The AI model used for this assistance was DeepSeek V4.1 Flash Free (model ID `deepseek-v4.1-flash-free`), running through the OpenCode coding agent.
+The AI model used for this assistance was DeepSeek V4.1 Flash, running through the OpenCode coding agent.
 
 - Initial scaffolding for the Python package layout (`pyproject.toml`, `src/skillsift/*`), unit test templates (`tests/*`), Excel styling boilerplate (`exporters.py`), and ReportLab PDF layout (`pdf_report.py`).
 - Exploratory Python scripts used to inspect phrasing templates, alias frequency, and company-name correlations across the 50 synthetic job descriptions.
